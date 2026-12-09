@@ -1,8 +1,8 @@
 import Image from "next/image";
 
 export const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.yl.laundrygoplus&hl=id";
-/** Not on the App Store yet: the button shows "Segera" until this is set. */
-export const APP_STORE_URL: string | null = null;
+/** null = not on that store: the button shows "Segera di …" and is not a link. */
+export const APP_STORE_URL: string | null = "https://apps.apple.com/id/app/laundrygo-kasir-laundry/id6837036652";
 
 const AppleIcon = ({ className }: { className: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -11,9 +11,12 @@ const AppleIcon = ({ className }: { className: string }) => (
 );
 
 const stores = [
-  { name: "Play Store", href: PLAY_STORE_URL, prefix: "Download di" },
-  { name: "App Store", href: APP_STORE_URL, prefix: "Segera di" },
-];
+  { name: "Play Store", href: PLAY_STORE_URL },
+  { name: "App Store", href: APP_STORE_URL },
+].map((store) => ({ ...store, prefix: store.href ? "Download di" : "Segera di" }));
+
+/** Store links the app is live on (structured data in layout.tsx). */
+export const STORE_URLS = stores.flatMap((store) => (store.href ? [store.href] : []));
 
 type Props = {
   // "badge": tombol besar 2 baris (Hero, Cara Pakai, Footer); "compact": tombol kecil untuk Navbar
@@ -45,7 +48,9 @@ const StoreButtons = ({ variant = "badge", theme = "light", className = "" }: Pr
               aria-label={`Download LaundryGo+ di ${store.name}`}
               className="flex items-center gap-2 px-3 sm:px-4 py-2.5 bg-white hover:bg-gray-50 border border-gray-200 text-gray-800 rounded-full transition-all font-medium text-sm shadow-sm hover:shadow-md hover:-translate-y-0.5"
             >
-              <Image src="/google-play-store-icon.svg" alt="" width={18} height={18} />
+              <span className="w-[18px] h-[18px] flex items-center justify-center [&>svg]:w-[18px] [&>svg]:h-[18px]">
+                <StoreIcon name={store.name} size={18} dark={false} />
+              </span>
               <span className="hidden sm:inline">{store.name}</span>
             </a>
           ))}

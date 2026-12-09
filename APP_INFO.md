@@ -41,6 +41,7 @@ Android: Bluetooth Classic dan BLE. iPhone: hanya printer BLE. Tanpa printer: no
 
 - Email support: aplikasigoumkm@gmail.com
 - WhatsApp admin: https://wa.me/62859106610011 (sama dengan `SUPPORT_WHATSAPP` di `packages/shared/src/legal.ts`)
-- Play Store: https://play.google.com/store/apps/details?id=com.yl.laundrygoplus (aktif setelah app terbit)
+- Play Store: https://play.google.com/store/apps/details?id=com.yl.laundrygoplus
+- App Store: https://apps.apple.com/id/app/laundrygo-kasir-laundry/id6837036652
 - Kebijakan Privasi / Syarat & Ketentuan / Hapus Akun: disajikan API (`https://api.laundrygoplus.id/privacy`, `/terms`, `/delete-account`), teksnya dari `packages/shared/src/legal.ts`
 - Semua nilai ini ada di `app/site.ts` dan `app/components/StoreButtons.tsx`

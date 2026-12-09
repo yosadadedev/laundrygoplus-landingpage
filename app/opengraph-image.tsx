@@ -51,7 +51,7 @@ export default async function OpengraphImage() {
               alignSelf: "flex-start",
             }}
           >
-            Gratis di Play Store
+            Gratis di Android & iPhone
           </div>
         </div>
         <div

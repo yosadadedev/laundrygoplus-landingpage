@@ -7,7 +7,7 @@ const CaraPakaiSection = () => {
       icon: "📲",
       title: "Download & Daftar",
       description:
-        "Unduh LaundryGo+ dari Google Play Store, lalu masuk dengan akun Google atau email. Gratis dan tanpa iklan.",
+        "Unduh LaundryGo+ dari Google Play Store atau App Store, lalu masuk dengan akun Google, Apple, atau email. Gratis dan tanpa iklan.",
     },
     {
       number: "2",

@@ -3,7 +3,7 @@ import { Comfortaa, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import WhatsAppFloat from "./components/WhatsAppFloat";
-import { PLAY_STORE_URL } from "./components/StoreButtons";
+import { STORE_URLS } from "./components/StoreButtons";
 import AnalyticsEvents from "./components/AnalyticsEvents";
 import { faqs, hargaFaqs, type Faq } from "./data/faqs";
 import { SITE_URL, SUPPORT_EMAIL, SUPPORT_PHONE } from "./site";
@@ -51,6 +51,7 @@ export const metadata: Metadata = {
     "aplikasi kasir laundry",
     "aplikasi laundry gratis",
     "aplikasi laundry android",
+    "aplikasi laundry iphone",
     "aplikasi laundry offline",
     "aplikasi laundry kiloan",
     "kasir laundry",
@@ -131,7 +132,7 @@ const jsonLd = {
         availableLanguage: ["id"],
       },
       parentOrganization: { "@type": "Organization", name: "Yosada Labs" },
-      sameAs: [PLAY_STORE_URL],
+      sameAs: STORE_URLS,
     },
     {
       "@type": "WebSite",
@@ -147,14 +148,14 @@ const jsonLd = {
       name: "LaundryGo+",
       alternateName: "LaundryGo+ Aplikasi Kasir Laundry",
       applicationCategory: "BusinessApplication",
-      operatingSystem: "Android",
+      operatingSystem: "Android, iOS",
       softwareVersion: "1.0.0",
       inLanguage: "id-ID",
       description:
         "Aplikasi kasir laundry untuk UMKM Indonesia: order kiloan & satuan, durasi Reguler/Express/Kilat, nota WhatsApp & printer, status cucian, kasbon, dan laporan. Offline-first.",
       url: siteUrl,
-      downloadUrl: [PLAY_STORE_URL],
-      installUrl: [PLAY_STORE_URL],
+      downloadUrl: STORE_URLS,
+      installUrl: STORE_URLS,
       screenshot: [`${siteUrl}/screens/kasir.webp`, `${siteUrl}/screens/order.webp`, `${siteUrl}/screens/laporan.webp`],
       featureList: [
         "Kasir laundry kiloan & satuan",

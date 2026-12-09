@@ -51,7 +51,7 @@ export const faqs: Faq[] = [
   {
     question: "Apakah tersedia untuk iPhone?",
     answer:
-      "Saat ini LaundryGo+ tersedia untuk HP dan tablet Android di Google Play Store. Versi iPhone sedang disiapkan.",
+      "Ya. LaundryGo+ tersedia di App Store untuk iPhone dan iPad, dan di Google Play Store untuk HP dan tablet Android. Satu akun bisa dipakai di keduanya, datanya tetap sama.",
   },
 ];
 
