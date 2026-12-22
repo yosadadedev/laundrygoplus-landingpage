@@ -87,6 +87,12 @@ export const metadata: Metadata = {
     title,
     description,
   },
+  // Verifikasi kepemilikan situs: <meta name="buildersharbour-verification" ...> di <head> semua halaman.
+  verification: {
+    other: {
+      "buildersharbour-verification": "bh-cad207dd92b49d048f27e27011420f11",
+    },
+  },
   robots: {
     index: true,
     follow: true,
