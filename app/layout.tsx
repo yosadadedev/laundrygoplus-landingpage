@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  // Gambar OG & Twitter diambil otomatis dari app/opengraph-image.tsx
+  // Gambar OG & Twitter diambil otomatis dari app/opengraph-image.jpg & app/twitter-image.jpg (dibuat di kasirgo-remotion-project: npm run og:laundrygo)
   openGraph: {
     title,
     description,
